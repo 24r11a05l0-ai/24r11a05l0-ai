@@ -1,6 +1,6 @@
-👋 Hi, I'm Tagaram Sai Kushal
+# 👋 Hi, I'm Tagaram Sai Kushal
 
-Aspiring Software Developer | Python Developer | Problem Solver
+### Aspiring Software Developer | Python | DSA | AI Engineering
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Projects+with+Python;Learning+Data+Structures+%26+Algorithms;Exploring+AI+%26+Backend+Development;Turning+Ideas+into+Working+Software" alt="Typing SVG" />
@@ -18,50 +18,43 @@ Aspiring Software Developer | Python Developer | Problem Solver
   </a>
 </p>
 
-🚀 About Me
+## 🚀 About Me
 
-I'm a Computer Science Engineering student passionate about building practical software solutions and continuously improving my problem-solving skills.
+I'm a Computer Science Engineering undergraduate interested in building practical software solutions, strengthening problem-solving skills and exploring AI engineering.
 
-💻 Interested in Software Development, Python and Artificial Intelligence.
+- 💻 Focused on software development, Python and backend technologies.
+- 🧠 Practicing Data Structures and Algorithms to develop strong problem-solving skills.
+- 🛠️ Building applications using Python, React and Flask.
+- 🤖 Exploring Generative AI, AI engineering and data analysis.
+- 🌱 Continuously improving my understanding of OOP, backend development and Git.
+- 🤝 Open to collaborating on meaningful software projects.
 
-🧠 Practicing Data Structures and Algorithms to improve problem-solving abilities.
+## 🛠️ Technical Skills
 
-🛠️ Building real-world projects using Python, React and Flask.
-
-🤖 Exploring AI Engineering, Generative AI and data analysis.
-
-🌱 Currently strengthening my knowledge of OOP, Backend Development and Git.
-
-🤝 Interested in collaborating on Python projects and open-source contributions.
-
-⚡ I enjoy debugging challenging problems and finding efficient solutions.
-
-🛠️ Technical Skills
-
-💻 Programming Languages
+### 💻 Programming Languages
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,java,c,js" alt="Programming Languages"/>
 </p>
 
-🌐 Web Development
+### 🌐 Web Development
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,react,flask" alt="Web Development"/>
 </p>
 
-🗄️ Database & Data Analysis
+### 🗄️ Database & Data Analysis
 
 <p align="left">   <img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="Databases"/>   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/> </p>
 
-🤖 AI & Machine Learning
+### 🤖 AI & Machine Learning
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=pytorch" alt="PyTorch"/>
   <img src="https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Generative AI"/>
 </p>
 
-⚙️ Tools & Platforms
+### ⚙️ Tools & Platforms
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" alt="Tools and Platforms"/>
@@ -70,19 +63,25 @@ I'm a Computer Science Engineering student passionate about building practical s
 
 ## 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=24r11a05l0-ai&show_icons=true&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=24r11a05l0-ai&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+</p>
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=24r11a05l0-ai&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</p>
 
 ### 🔥 Contribution Streak
 
-![GitHub Streak](https://streak-stats.demolab.com?user=24r11a05l0-ai&theme=tokyonight&hide_border=true)
-
-### 📈 Contribution Activity
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=24r11a05l0-ai&theme=tokyo-night&hide_border=true)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=24r11a05l0-ai&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
 
 ### 🐍 Contribution Snake
 
-![Contribution Snake](https://raw.githubusercontent.com/24r11a05l0-ai/24r11a05l0-ai/output/github-contribution-grid-snake.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/24r11a05l0-ai/24r11a05l0-ai/output/github-contribution-grid-snake.svg" alt="Animated GitHub Contribution Snake" />
+</p>
 
 
 ## 🚀 Featured Projects
@@ -177,8 +176,6 @@ A web application developed to present water-related information and stories thr
 
 ---
 
----
-
 ## 🏆 Certifications & Achievements
 
 ### 🥇 Academic Achievements
@@ -212,8 +209,6 @@ A web application developed to present water-related information and stories thr
 
 - Participated in Smart Interviews competitive programming training.
 - Recognized by the training department for participation in CodeChef Starters 261 (Division 2).
-
----
 
 ---
 
