@@ -50,21 +50,23 @@
 
 ---
 
+
 ## 📊 GitHub Analytics
 
-\<p align="center">   \<a href="[https://gitshine.com/stats/24r11a05l0-ai](https://gitshine.com/stats/24r11a05l0-ai)">     \<img src="[https://gitshine.com/card/24r11a05l0-ai?theme=dark](https://gitshine.com/card/24r11a05l0-ai?theme=dark)" alt="GitHub Analytics" width="95%"/>   \</a> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=24r11a05l0-ai&show_icons=true&theme=tokyonight&hide_border=true)
 
 ### 🔥 Contribution Streak
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=24r11a05l0-ai&theme=dark&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF](https://streak-stats.demolab.com?user=24r11a05l0-ai\&theme=dark\&hide_border=true\&background=0D1117\&ring=00D9FF\&fire=00D9FF\&currStreakLabel=00D9FF)" alt="GitHub Contribution Streak" width="80%"/>
-\</p>
+![GitHub Streak](https://streak-stats.demolab.com?user=24r11a05l0-ai&theme=tokyonight&hide_border=true)
 
-### 🐍 Contribution Activity
+### 📈 Contribution Activity
 
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/24r11a05l0-ai/24r11a05l0-ai/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/24r11a05l0-ai/24r11a05l0-ai/output/github-contribution-grid-snake.svg)" alt="Contribution Snake Animation" width="100%"/> \</p>
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=24r11a05l0-ai&theme=tokyo-night&hide_border=true)
 
----
+### 🐍 Contribution Snake
+
+![Contribution Snake](https://raw.githubusercontent.com/24r11a05l0-ai/24r11a05l0-ai/output/github-contribution-grid-snake.svg)
+
 
 ## 🚀 Featured Projects
 
