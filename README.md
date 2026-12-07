@@ -1,37 +1,126 @@
-<h1 align="center">Hi 👋, I'm Tagaram Sai Kushal</h1>
-<h3 align="center">Aspiring Software Developer with a strong interest in Python and Data Structures</h3>
+# 👋 Hi, I'm Tagaram Sai Kushal
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=24r11a05l0-ai&label=Profile%20views&color=0e75b6&style=flat" alt="24r11a05l0-ai" /> </p>
+### Aspiring Software Developer | Python Developer | Problem Solver
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=24r11a05l0-ai" alt="24r11a05l0-ai" /></a> </p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Projects+with+Python;Learning+Data+Structures+%26+Algorithms;Exploring+AI+%26+Backend+Development;Turning+Ideas+into+Working+Software](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Building+Projects+with+Python;Learning+Data+Structures+%26+Algorithms;Exploring+AI+%26+Backend+Development;Turning+Ideas+into+Working+Software)" alt="Typing SVG" /> \</p>
 
-- 🔭 I’m currently working on **I’m currently strengthening my Data Structures and Algorithms skills while building Python projects.**
+\<p align="center">   \<a href="[https://github.com/24r11a05l0-ai](https://github.com/24r11a05l0-ai)">     \<img src="[https://komarev.com/ghpvc/?username=24r11a05l0-ai&label=Profile%20Views&color=00D9FF&style=for-the-badge](https://komarev.com/ghpvc/?username=24r11a05l0-ai\&label=Profile%20Views\&color=00D9FF\&style=for-the-badge)" alt="Profile Views"/>   \</a>   \<a href="[https://github.com/24r11a05l0-ai?tab=followers](https://github.com/24r11a05l0-ai?tab=followers)">     \<img src="[https://img.shields.io/github/followers/24r11a05l0-ai?label=Followers&style=for-the-badge&color=blue](https://img.shields.io/github/followers/24r11a05l0-ai?label=Followers\&style=for-the-badge\&color=blue)" alt="Followers"/>   \</a>   \<a href="[https://github.com/24r11a05l0-ai?tab=repositories](https://github.com/24r11a05l0-ai?tab=repositories)">     \<img src="[https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2F24r11a05l0-ai&query=%24.public_repos&label=Public%20Repos&color=brightgreen&style=for-the-badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2F24r11a05l0-ai\&query=%24.public_repos\&label=Public%20Repos\&color=brightgreen\&style=for-the-badge)" alt="Public Repositories"/>   \</a> \</p>
 
-- 🌱 I’m currently learning **Data Structures, Algorithms, Object-Oriented Programming, Git, and Backend Development.**
+---
 
-- 👯 I’m looking to collaborate on **Python projects, open-source contributions, and beginner-friendly software development projects.**
+## 🚀 About Me
 
-- 🤝 I’m looking for help with **Advanced Algorithms, System Design, and Best Practices in Software Development.**
+- 🎓 Computer Science Engineering student.
+- 💻 Interested in Software Development, Python and Artificial Intelligence.
+- 🧠 Strengthening my Data Structures and Algorithms skills through consistent problem-solving.
+- 🛠️ Building practical projects using Python, React and Flask.
+- 🌱 Currently exploring Backend Development, OOP, Git and AI Engineering.
+- 🤝 Open to collaborating on Python projects and beginner-friendly open-source contributions.
+- ⚡ I enjoy debugging challenging problems and finding optimized solutions.
 
-- 💬 Ask me about **Python, Data Structures, Algorithms, Problem Solving, and Git.**
+---
 
-- 📫 How to reach me **https://www.linkedin.com/in/tagaram-sai-kushal/**
+## 🛠️ Tech Stack
 
-- ⚡ Fun fact **I enjoy debugging challenging problems and optimizing solutions.**
+### Programming Languages
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/tagaram-sai-kushal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="tagaram-sai-kushal" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/bright_gale_43" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="bright_gale_43" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/24r11a05l0" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="24r11a05l0" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/24r11a05l0" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="24r11a05l0" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/m9cspayht0" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="m9cspayht0" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/24r11aecfy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="24r11aecfy" height="30" width="40" /></a>
-</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,c,js,ts,php](https://skillicons.dev/icons?i=python,java,c,js,ts,php)" />
+\</p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+### Frontend Development
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=24r11a05l0-ai&show_icons=true&locale=en&layout=compact" alt="24r11a05l0-ai" /></p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,figma](https://skillicons.dev/icons?i=html,css,react,figma)" />
+\</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=24r11a05l0-ai&show_icons=true&locale=en" alt="24r11a05l0-ai" /></p>
+### Backend & Database
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=flask,nodejs,express,mysql,mongodb](https://skillicons.dev/icons?i=flask,nodejs,express,mysql,mongodb)" />
+\</p>
+
+### Data Science & AI
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=pytorch](https://skillicons.dev/icons?i=pytorch)" />   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" /> \</p>
+
+### Tools & Platforms
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,photoshop](https://skillicons.dev/icons?i=git,github,vscode,postman,photoshop)" /> \</p>
+
+---
+
+## 📊 GitHub Analytics
+
+\<p align="center">   \<a href="[https://gitshine.com/stats/24r11a05l0-ai](https://gitshine.com/stats/24r11a05l0-ai)">     \<img src="[https://gitshine.com/card/24r11a05l0-ai?theme=dark](https://gitshine.com/card/24r11a05l0-ai?theme=dark)" alt="GitHub Analytics" width="95%"/>   \</a> \</p>
+
+### 🔥 Contribution Streak
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=24r11a05l0-ai&theme=dark&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF](https://streak-stats.demolab.com?user=24r11a05l0-ai\&theme=dark\&hide_border=true\&background=0D1117\&ring=00D9FF\&fire=00D9FF\&currStreakLabel=00D9FF)" alt="GitHub Contribution Streak" width="80%"/>
+\</p>
+
+### 🐍 Contribution Activity
+
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/24r11a05l0-ai/24r11a05l0-ai/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/24r11a05l0-ai/24r11a05l0-ai/output/github-contribution-grid-snake.svg)" alt="Contribution Snake Animation" width="100%"/> \</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Scriptoria
+
+**AI-Powered Writing Assistant**
+
+A Python-based application built using Streamlit and Groq to explore AI-powered writing capabilities.
+
+`Python` `Streamlit` `Groq API`
+
+[View Repository →](https://github.com/24r11a05l0-ai/Scriptoria)
+
+### 2. Vi-Notes
+
+**Notes Management Application**
+
+A full-stack project developed using React, TypeScript and Flask as part of an internship project.
+
+`React` `TypeScript` `Flask`
+
+[View Repository →](https://github.com/24r11a05l0-ai/vi-notes)
+
+### 3. FoodDeliveryWebApp
+
+**AI-Powered Food Delivery Application**
+
+A web application project with separate frontend and backend repositories.
+
+`HTML` `Java` `Web Development`
+
+[Frontend Repository →](https://github.com/24r11a05l0-ai/FoodDeliveryWebApp-Frontend)
+
+[Backend Repository →](https://github.com/24r11a05l0-ai/FoodDeliveryWebApp-Backend)
+
+---
+
+## 💻 Coding Profiles
+
+\<p align="center">   \<a href="[https://leetcode.com/m9cspayht0/](https://leetcode.com/m9cspayht0/)">     \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />   \</a>   \<a href="[https://www.codechef.com/users/bright_gale_43](https://www.codechef.com/users/bright_gale_43)">     \<img src="[https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge\&logo=codechef\&logoColor=white)" />   \</a>   \<a href="[https://codeforces.com/profile/24r11a05l0](https://codeforces.com/profile/24r11a05l0)">     \<img src="[https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge\&logo=codeforces\&logoColor=white)" />   \</a>   \<a href="[https://www.hackerrank.com/24r11a05l0](https://www.hackerrank.com/24r11a05l0)">     \<img src="[https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge\&logo=hackerrank\&logoColor=white)" />   \</a>   \<a href="[https://auth.geeksforgeeks.org/user/24r11aecfy](https://auth.geeksforgeeks.org/user/24r11aecfy)">     \<img src="[https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge\&logo=geeksforgeeks\&logoColor=white)" />   \</a> \</p>
+
+---
+
+## 🏆 Certifications & Achievements
+
+- 🥇 NPTEL – Joy of Computing using Python: Elite + Gold (Top 5%).
+- 💼 IIT Ropar – Virtual Internship.
+- 💼 Infosys Springboard – Virtual Internship 6.0.
+- 🏅 Smart Interviews – Competitive Programming Training.
+
+---
+
+## 🤝 Connect With Me
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/tagaram-sai-kushal/](https://www.linkedin.com/in/tagaram-sai-kushal/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="mailto\:YOUR_EMAIL">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a>   \<a href="[https://github.com/24r11a05l0-ai](https://github.com/24r11a05l0-ai)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a> \</p>
+
+\<p align="center">   ### 💡 "Consistency turns small improvements into extraordinary results." \</p>
+
+\<p align="center">   ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect. \</p>
